@@ -1,7 +1,7 @@
 // This file contains pure JavaScript. Do NOT include <script> tags here.
 
 // Define your deployed backend URL here
-const BACKEND_URL = 'http://10.30.1.117:5000';
+const backendUrl = 'https://scc-backend.onrender.com';
 document.querySelector(".login-form").addEventListener("submit", async function (e) {
   e.preventDefault(); // Prevents the default form submission (page reload)
 

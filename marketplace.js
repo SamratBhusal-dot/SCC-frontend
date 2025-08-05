@@ -1,5 +1,5 @@
 // Define your deployed backend URL here
-const BACKEND_URL = 'http://10.30.1.117:5000';
+const backendUrl = 'https://scc-backend.onrender.com';
 // REMOVE ALL FIREBASE CLIENT-SIDE CONFIGURATION AND INITIALIZATION:
 // const firebaseConfig = { ... };
 // if (!firebase.apps.length) { firebase.initializeApp(firebaseConfig); } else { firebase.app(); }

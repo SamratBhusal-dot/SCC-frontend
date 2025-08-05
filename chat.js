@@ -1,4 +1,4 @@
-const BACKEND_URL = 'http://10.30.1.117:5000';
+const backendUrl = 'https://scc-backend.onrender.com';
 
 document.addEventListener('DOMContentLoaded', () => {
     const chatPopup = document.getElementById('chatPopup');
