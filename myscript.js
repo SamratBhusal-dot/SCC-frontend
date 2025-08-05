@@ -1,7 +1,9 @@
 // This file contains pure JavaScript. Do NOT include <script> tags here.
 
 // Define your deployed backend URL here
-const backendUrl = 'https://scc-backend.onrender.com';
+// IMPORTANT: Ensure this matches your actual Render backend service URL
+const backendUrl = 'https://scc-backend-ev2n.onrender.com'; // Use your actual Render backend URL
+
 document.querySelector(".login-form").addEventListener("submit", async function (e) {
   e.preventDefault(); // Prevents the default form submission (page reload)
 
@@ -9,8 +11,8 @@ document.querySelector(".login-form").addEventListener("submit", async function 
   const password = document.getElementById("password").value;
 
   try {
-    // Use the BACKEND_URL constant for your fetch request
-    const res = await fetch(`${BACKEND_URL}/api/auth/login`, {
+    // Use the correctly cased 'backendUrl' constant for your fetch request
+    const res = await fetch(`${backendUrl}/api/auth/login`, {
       method: "POST",
       headers: {
         "Content-Type": "application/json"

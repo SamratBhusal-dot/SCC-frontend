@@ -1,5 +1,9 @@
+// This file contains pure JavaScript. Do NOT include <script> tags here.
+
 // Define your deployed backend URL here
-const backendUrl = 'https://scc-backend.onrender.com';
+// IMPORTANT: Ensure this matches your actual Render backend service URL
+const backendUrl = 'https://scc-backend-ev2n.onrender.com'; // Use your actual Render backend URL
+
 document.addEventListener("DOMContentLoaded", () => {
   const registerForm = document.querySelector(".register-form");
 
@@ -18,8 +22,8 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     try {
-      // Use the BACKEND_URL constant for your fetch request
-      const res = await fetch(`${BACKEND_URL}/api/auth/register`, {
+      // Use the correctly cased 'backendUrl' constant for your fetch request
+      const res = await fetch(`${backendUrl}/api/auth/register`, {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
